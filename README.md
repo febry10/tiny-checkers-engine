@@ -23,5 +23,5 @@ game, `POST /move` plays one of the legal moves.
 
 ## Size
 
-`main.py` is 2,465 bytes (limit 4,096); the whole snapshot is under
+`main.py` is 2,589 bytes (limit 4,096); the whole snapshot is under
 the 8,192-byte cap.
